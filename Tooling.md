@@ -1,4 +1,4 @@
-Because CloudFormation templates use the JSON format, gsen3 uses JSON as its native format. Information captured in JSON files is processed via two JSON aware tools - the freemarker template engine and the jq filter utility.
+Because CloudFormation templates use the JSON format, gsen3 uses JSON as its native data format. Information captured in JSON files is processed via two JSON aware tools - the [freemarker](http://freemarker.org/) template engine and the jq filter utility.
 
 Freemarker uses a JSON compatible internal data model and permits the direct import of JSON files into this model. While freemarker is provided as a Java library, gsgen3 provides a wrapper  around this to permit its use as a cli tool. gsgen3 thus requires access to a Java runtime environment.
 
