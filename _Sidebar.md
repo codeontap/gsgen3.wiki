@@ -5,15 +5,15 @@ Models
 * [Deployment model](Deployment-Model)
 * [Model evolution](Model-Evolution)
 * Blueprints
-    * [Structure](Blueprint Structure)
-    * [Common attributes]()
+    * [Structure](Blueprint-Structure)
+    * [Standard attributes](Standard-Attributes)
 
 CF Template conventions
 * [VPC](vpc)
-* [cloud_init integration](cloud_init-integration)
+* [cloud_init integration](cloud_init-Integration)
 * [Puppet Integration](Puppet-Integration)
 
 Getting going
 * [Tooling](tooling)
 * [Directory Tree](Directory-Tree)
-* [Script Grouping](tooling)
+* [Script Categories](Script-Categories)
