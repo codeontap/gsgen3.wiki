@@ -14,7 +14,7 @@ While very powerful, CF templates can quickly become difficult to manage given t
 * limited facilities for modularisation, and 
 * absence of mechanisms to express complex logic. 
 
-For a project of reasonable size, CF templates rapidly become unwieldy. 
+For a project of reasonable size, CF templates rapidly become unwieldy if manually maintained. 
 
 Instead of directly manipulating CF templates, gsgen3
 * defines the project requirements in a _blueprint_, using a JSON based [DSL](https://en.wikipedia.org/wiki/Domain-specific_language),
