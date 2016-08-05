@@ -14,7 +14,7 @@ jq is expected to be available on the path. gsgen3 has been tested with jq 1.5.
 
 # dos2unix
 
-Occasionally, it is necessary to ensure files comply with a particular line ending convention, gsgen3 assumes the availability of the dos2unix utility on the path.
+Occasionally, it is necessary to ensure files comply with a particular line ending convention. In this situation, gsgen3 assumes the availability of the dos2unix utility on the path.
 
 # Bash scripts
 
