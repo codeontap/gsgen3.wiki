@@ -33,7 +33,7 @@ syncAccountBuckets.sh populates the account level buckets used to support the in
 
 createTemplate.sh is the primary script used to create a CF template at one of the supported levels - account, project, segment, solution or application. Helper scripts are also provided for each level which simply invoke createTemplate with a specific value for the level.
 
-# CF Stack management
+# CF stack management
 
 createStack.sh supports the creation of a CF stack and capture the resulting output.
 
