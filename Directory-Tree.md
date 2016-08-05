@@ -2,7 +2,8 @@ The gsgen3 directory tree is designed to permit flexibility in the choice of whi
 
 It assumes a specific aws account is being targetted by deployments, and so the root of the tree is named with the id assigned to the account, referred to as the "Organisation Account Id" or "OAID" for short.
 
-The first separation is between "config" and "infrastructure" information. The config tree covers blueprint and configuration information while the infrastructure tree holds credentials and the outputs of the stack that are created.
+Below the OAID, the first separation is between "config" and "infrastructure" information. The config tree covers blueprint and configuration information while the infrastructure tree holds credentials and the outputs of any stacks that are created.
+
 The next level in the config and infrastructure represents the project being deployed and the account into which it is being deployed. The project directory is named using the project id, while the account directory is again named using the OAID.
 
 On the config branch, the account directory holds the organisation and account file while the project directory holds the project file. Under these are the solutions and deployments directories. 
