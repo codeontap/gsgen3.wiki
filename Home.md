@@ -1,6 +1,6 @@
 gsgen3 is a framework for generating and maintaining AWS CloudFormation (CF) templates to manage the deployment of projects to the AWS cloud. 
 
-It is assumed you understand the capabilities of Cloud Formation - see the [AWS site](https://aws.amazon.com/cloudformation/) for loads of background information.
+It is assumed you understand the capabilities of Cloud Formation - see the [AWS site][cf] for loads of background information.
 
 There are lots of reasons to use Cloudformation, including
 * naturally supporting the idea of disposable infrastructure and applying a patterns based approach to infrastructure,
@@ -17,7 +17,7 @@ While very powerful, CF templates can quickly become difficult to manage given t
 For a project of reasonable size, CF templates rapidly become unwieldy if manually maintained. 
 
 Instead of directly manipulating CF templates, gsgen3
-* defines the project requirements in a _blueprint_, using a JSON based [DSL](https://en.wikipedia.org/wiki/Domain-specific_language),
+* defines the project requirements in a _blueprint_, using a JSON based [DSL][],
 * minimises the information to be captured by applying conventions to the use of the CF templates, and
 * provides a repeatable mechanism to completely auto-generate CF templates from the blueprint according to these conventions.
 
@@ -32,3 +32,5 @@ The generation mechanism
 * permits the management of credentials and their injection as required into CF templates, and
 * for docker based applications, supports the management of application level configuration information and its injection into docker containers at run-time.
 
+[cf]: https://aws.amazon.com/cloudformation/
+[dsl]: https://en.wikipedia.org/wiki/Domain-specific_language
