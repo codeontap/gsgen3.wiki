@@ -16,4 +16,6 @@ CF Template conventions
 Getting going
 * [Tooling](tooling)
 * [Directory Tree](Directory-Tree)
+    * [Config](Config-Tree)
+    * [Infrastructure](Infrastructure-Tree)
 * [Script Categories](Script-Categories)
