@@ -1,0 +1,3 @@
+Any EC2 server created by gsgen3 is provided with a file in /etc/gosource/fact.sh which defines a number of name/value pairs providing key configuration such as account, project, environment and segment information. 
+
+The /opt/gosource/startup directory is also populated with the contents of a "code" bucket. The permits specialised startup functions to be performed such as the assignment of Elastic IPs to servers created as part of an ASG group, the configuration of NAT functionality or the assignment of an ECS cluster id. These scripts are in turn invoked as part of the cloud_init configuration provided depending on the intended function of the server.
