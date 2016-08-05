@@ -3,7 +3,7 @@ gsgen3 is a framework for generating and maintaining AWS CloudFormation (CF) tem
 It is assumed you understand the capabilities of Cloud Formation - see the [AWS site](https://aws.amazon.com/cloudformation/) for loads of background information.
 
 There are lots of reasons to use Cloudformation, including
-* naturally supporting the idea of disposable infrastructure and applying the patterns approach to infrastructure,
+* naturally supporting the idea of disposable infrastructure and applying a patterns based approach to infrastructure,
 * the ability to declaratively control the use of the majority of AWS services,
 * the ability to update stacks, with AWS identifying and managing those resources affected by the update,
 * the ability to completely clean up complex infrastructure via removal of a single CF stack, and
