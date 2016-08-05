@@ -26,7 +26,7 @@ Blueprints
 * support a hierarchical override mechanism, permitting the selective variation of reusable solution patterns.
 
 The generation mechanism
-* assumes a standard directory structure (convention over configuration),
+* assumes a standard directory structure,
 * permits the results of one stack to be passed to others, allowing modularisation of CF templates,
 * uses a JSON aware template approach itself to define the contents of CF templates, using the blueprint as input,
 * permits the management of credentials and their injection as required into CF templates, and
