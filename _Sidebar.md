@@ -11,7 +11,7 @@ Models
 CF Template conventions
 * [VPC](vpc)
 * [cloud_init integration](cloud_init-Integration)
-* [Puppet Integration](Puppet-Integration)
+* [Puppet integration](Puppet-Integration)
 
 Getting going
 * [Tooling](tooling)
