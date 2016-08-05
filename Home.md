@@ -28,7 +28,7 @@ Blueprints
 The generation mechanism
 * assumes a standard directory structure,
 * permits the results of one stack to be passed to others, allowing modularisation of CF templates and flexible control of their level of granularity,
-* uses a JSON aware template approach itself to define the contents of CF templates, using the blueprint as input,
+* internally uses a JSON aware template engine itself to permit complex logic in defining the contents of CF templates, using the blueprint information as input,
 * permits the management of credentials and their injection as required into CF templates, and
 * for docker based applications, supports the management of application level configuration information and its injection into docker containers at run-time.
 
